@@ -1,0 +1,59 @@
+{
+  "project": {"name": "JAD-MARJANE", "description": "摩洛哥JAD-MARJANE通信工程Mock数据"},
+  "objects": {
+    "site": [
+      {"code": "PM-JAD-MAR-0001", "type": "PM", "ref_plaque": "JAD-MAR", "mode_pose": "AERIEN", "statut": "DEPLOYE"},
+      {"code": "PM-JAD-MAR-0002", "type": "PM", "ref_plaque": "JAD-MAR", "mode_pose": "AERIEN", "statut": "DEPLOYE"},
+      {"code": "NRO-JAD-MAR-0001", "type": "NRO", "ref_plaque": "JAD-MAR", "mode_pose": "FACADE", "statut": "DEPLOYE"}
+    ],
+    "boite": [
+      {"code": "BPE-JAD-MAR-1021", "type": "BPE", "code_ptc": "IAM-CHA-1021", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0002", "mode_pose": "CHAMBRE", "capacite": 72, "nb_logement": 10, "nb_splices": 0, "nb_fibre_util": 10, "fabricant": "FBR", "ref_bpe": "FBR-BPO72", "nb_cassettes_max": 4, "cable_amont": "CDI-UNF-EJA01-MRJ02-TDI03", "statut": "DEPLOYE", "x": 123456.0, "y": 789012.0},
+      {"code": "BPE-JAD-MAR-1022", "type": "BPE", "code_ptc": "IAM-CHA-1022", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0002", "mode_pose": "CHAMBRE", "capacite": 48, "nb_logement": 8, "nb_splices": 2, "nb_fibre_util": 8, "fabricant": "FBR", "ref_bpe": "FBR-BPO48", "nb_cassettes_max": 3, "cable_amont": "CDI-UNF-EJA01-MRJ02-TDI04", "statut": "DEPLOYE", "x": 123789.0, "y": 789345.0},
+      {"code": "BPE-JAD-MAR-1023", "type": "BPE", "code_ptc": "IAM-CHA-1023", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0001", "mode_pose": "AERIEN", "capacite": 24, "nb_logement": 5, "nb_splices": 1, "nb_fibre_util": 5, "fabricant": "FBR", "ref_bpe": "FBR-BPO24", "nb_cassettes_max": 2, "cable_amont": "CDI-UNF-EJA01-MRJ02-TDI05", "statut": "DEPLOYE", "x": 124012.0, "y": 789678.0},
+      {"code": "PBO-JAD-MAR-0001", "type": "PBO", "code_ptc": "IAM-CHA-0001", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0001", "mode_pose": "POLE", "capacite": 12, "nb_logement": 4, "nb_splices": 0, "nb_fibre_util": 3, "fabricant": "FBR", "ref_bpe": "FBR-PBO12", "nb_cassettes_max": 1, "cable_amont": "CDI-JAD-MAR-0001", "statut": "DEPLOYE", "x": 124234.0, "y": 789901.0},
+      {"code": "PBO-JAD-MAR-0002", "type": "PBO", "code_ptc": "IAM-CHA-0002", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0001", "mode_pose": "POLE", "capacite": 12, "nb_logement": 4, "nb_splices": 0, "nb_fibre_util": 2, "fabricant": "FBR", "ref_bpe": "FBR-PBO12", "nb_cassettes_max": 1, "cable_amont": "CDI-JAD-MAR-0002", "statut": "DEPLOYE", "x": 124456.0, "y": 790123.0}
+    ],
+    "cable": [
+      {"code": "CDI-UNF-EJA01-MRJ02-TDI03", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0002", "origine": "NRO-JAD-MAR-0001", "extremite": "BPE-JAD-MAR-1021", "type_cable": "DISTRIBUTION", "diametre": 12.0, "mode_pose": "AERIEN", "capacite": 72, "modulo": 6, "fabricant": "FBR", "type_fibre": "G652D", "nb_fibre_util": 10, "nb_fibre_disp": 62, "statut": "DEPLOYE", "longueur": 5253.0},
+      {"code": "CDI-UNF-EJA01-MRJ02-TDI04", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0002", "origine": "NRO-JAD-MAR-0001", "extremite": "BPE-JAD-MAR-1022", "type_cable": "DISTRIBUTION", "diametre": 10.0, "mode_pose": "CHAMBRE", "capacite": 48, "modulo": 4, "fabricant": "FBR", "type_fibre": "G652D", "nb_fibre_util": 8, "nb_fibre_disp": 40, "statut": "DEPLOYE", "longueur": 3890.0},
+      {"code": "CDI-UNF-EJA01-MRJ02-TDI05", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0001", "origine": "PM-JAD-MAR-0001", "extremite": "BPE-JAD-MAR-1023", "type_cable": "DISTRIBUTION", "diametre": 8.0, "mode_pose": "AERIEN", "capacite": 24, "modulo": 2, "fabricant": "FBR", "type_fibre": "G652D", "nb_fibre_util": 5, "nb_fibre_disp": 19, "statut": "DEPLOYE", "longueur": 2150.0},
+      {"code": "CDI-JAD-MAR-0001", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0001", "origine": "BPE-JAD-MAR-1023", "extremite": "PBO-JAD-MAR-0001", "type_cable": "DISTRIBUTION", "diametre": 6.0, "mode_pose": "AERIEN", "capacite": 12, "modulo": 1, "fabricant": "FBR", "type_fibre": "G657A2", "nb_fibre_util": 3, "nb_fibre_disp": 9, "statut": "DEPLOYE", "longueur": 850.0},
+      {"code": "CDI-JAD-MAR-0002", "ref_plaque": "JAD-MAR", "ref_nro": "UNF-NRO-JAD-MAR", "ref_pm": "JAD-MAR-0001", "origine": "BPE-JAD-MAR-1023", "extremite": "PBO-JAD-MAR-0002", "type_cable": "DISTRIBUTION", "diametre": 6.0, "mode_pose": "AERIEN", "capacite": 12, "modulo": 1, "fabricant": "FBR", "type_fibre": "G657A2", "nb_fibre_util": 2, "nb_fibre_disp": 10, "statut": "DEPLOYE", "longueur": 920.0}
+    ],
+    "ptech": [
+      {"code": "CHA-1021", "type": "CHAMBRE", "nature": "CABLAGE", "hauteur_appui": 1.5, "type_appui": "SOL", "effort_appui": 100, "nb_boitiers": 2, "statut": "DEPLOYE", "x": 123456.0, "y": 789012.0},
+      {"code": "CHA-1022", "type": "CHAMBRE", "nature": "CABLAGE", "hauteur_appui": 1.5, "type_appui": "SOL", "effort_appui": 100, "nb_boitiers": 1, "statut": "DEPLOYE", "x": 123789.0, "y": 789345.0},
+      {"code": "POT-0001", "type": "POT", "nature": "AERIEN", "hauteur_appui": 7.0, "type_appui": "POLE", "effort_appui": 200, "nb_boitiers": 1, "statut": "DEPLOYE", "x": 124234.0, "y": 789901.0}
+    ],
+    "infrastructure": [
+      {"code": "INF-JAD-MAR-001", "origine": "NRO-JAD-MAR-0001", "extremite": "CHA-1021", "composition": "4X40", "type": "FOURREAU", "type_log": "SOUTERRAIN", "statut": "DEPLOYE", "longueur": 1200.0},
+      {"code": "INF-JAD-MAR-002", "origine": "CHA-1021", "extremite": "CHA-1022", "composition": "4X40", "type": "FOURREAU", "type_log": "SOUTERRAIN", "statut": "DEPLOYE", "longueur": 800.0}
+    ]
+  },
+  "fiber_assignments": [
+    {"cable_code": "CDI-UNF-EJA01-MRJ02-TDI03", "cable_name": "NRO→BPE-1021", "capacity": 72, "assigned": [{"tube":1,"fiber":1,"core":1,"status":"occupied"},{"tube":1,"fiber":1,"core":2,"status":"occupied"},{"tube":1,"fiber":1,"core":3,"status":"occupied"},{"tube":1,"fiber":1,"core":4,"status":"occupied"},{"tube":1,"fiber":1,"core":5,"status":"occupied"},{"tube":1,"fiber":1,"core":6,"status":"occupied"},{"tube":1,"fiber":1,"core":7,"status":"occupied"},{"tube":1,"fiber":1,"core":8,"status":"occupied"},{"tube":1,"fiber":1,"core":9,"status":"occupied"},{"tube":1,"fiber":1,"core":10,"status":"occupied"}], "available": [{"tube":1,"fiber":1,"core_start":11,"core_end":12}]},
+    {"cable_code": "CDI-UNF-EJA01-MRJ02-TDI04", "capacity": 48, "assigned": [{"tube":1,"fiber":1,"core":1,"status":"occupied"},{"tube":1,"fiber":1,"core":2,"status":"occupied"},{"tube":1,"fiber":1,"core":3,"status":"occupied"},{"tube":1,"fiber":1,"core":4,"status":"occupied"},{"tube":1,"fiber":1,"core":5,"status":"occupied"},{"tube":1,"fiber":1,"core":6,"status":"occupied"},{"tube":1,"fiber":1,"core":7,"status":"occupied"},{"tube":1,"fiber":1,"core":8,"status":"occupied"}], "available": [{"tube":1,"fiber":1,"core_start":9,"core_end":12},{"tube":2,"fiber":1,"core_start":1,"core_end":12}]}
+  ],
+  "bom_reference": [
+    {"material_code":"500003800","description":"Pengamanan & Persiapan (Kesehatan dan Keselamatan Kerja)","manufacturer":"FH-FH","unit":"PC","quantity":1.0},
+    {"material_code":"500003890","description":"Transportasi, Mobilisasi & demobilisasi","manufacturer":"FH-FH","unit":"PC","quantity":1.0},
+    {"material_code":"500002050","description":"Instal FO core type SM G.652.D-ADSS 24 cores","manufacturer":"FH-SUBCON SERVICE","unit":"KM","quantity":5.253},
+    {"material_code":"500002054","description":"Instal 72 cores capacity pole mounted FDT","manufacturer":"FH-SUBCON SERVICE","unit":"PC","quantity":1.0},
+    {"material_code":"500002142","description":"Instal Pole mounted outdoor type (16 ports type) Pole","manufacturer":"FH-SUBCON SERVICE","unit":"PC","quantity":30.0},
+    {"material_code":"500000510","description":"Splicing","manufacturer":"SUBCON SERVICE","unit":"PC","quantity":60.0},
+    {"material_code":"200000290","description":"Label Cable (on pole, in Handhole)","manufacturer":"SUBCON MATERIAL&SERVICE","unit":"PC","quantity":11.0},
+    {"material_code":"200000273","description":"Label FDT","manufacturer":"SUBCON MATERIAL&SERVICE","unit":"PC","quantity":1.0},
+    {"material_code":"200000288","description":"Label FAT (include QR Code)","manufacturer":"SUBCON MATERIAL&SERVICE","unit":"PC","quantity":30.0},
+    {"material_code":"500001742","description":"Label Pole","manufacturer":"SUBCON MATERIAL&SERVICE","unit":"PC","quantity":103.0},
+    {"material_code":"500002155","description":"RT/RW Permit","manufacturer":"PERMIT","unit":"M","quantity":442.0},
+    {"material_code":"500002480","description":"Pemasangan Tiang 7 meter 4\", STEL L-003 1996","manufacturer":"FH-SUBCON SERVICE","unit":"PC","quantity":1.0},
+    {"material_code":"500002337","description":"Pemasangan Tiang Tunggal 9 meter 4\", STEL L-003 1996","manufacturer":"FH-SUBCON SERVICE","unit":"PC","quantity":8.0},
+    {"material_code":"500002159","description":"Pemasangan Tiang 7 meter 3 inch","manufacturer":"FH-SUBCON SERVICE","unit":"PC","quantity":51.0},
+    {"material_code":"500004729","description":"PEMASANGAN POLE / TIANG UDARA 7 M 2.5","manufacturer":"FH-SUBCON SERVICE","unit":"PC","quantity":43.0},
+    {"material_code":"200000185","description":"Cable loop holder/plat strip/Cable hanger","manufacturer":"SUBCON MATERIAL&SERVICE","unit":"PC","quantity":31.0},
+    {"material_code":"200001033","description":"Instalasi strand wire/sling messenger 6 mm","manufacturer":"SUBCON MATERIAL&SERVICE","unit":"M","quantity":1078.0},
+    {"material_code":"200000149","description":"1. Plate belt 20mm","manufacturer":"SUBCON MATERIAL&SERVICE","unit":"PC","quantity":124.0},
+    {"material_code":"200000148","description":"2. Suspension clamp","manufacturer":"SUBCON MATERIAL&SERVICE","unit":"PC","quantity":14.0},
+    {"material_code":"200000172","description":"4. Buldog grip","manufacturer":"SUBCON MATERIAL&SERVICE","unit":"PC","quantity":162.0}
+  ]
+}
